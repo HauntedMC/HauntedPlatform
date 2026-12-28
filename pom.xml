@@ -35,7 +35,7 @@
         <haunted.jspecify.version>1.0.1</haunted.jspecify.version>
         <haunted.jpa.version>3.2.0</haunted.jpa.version>
         <haunted.jaxb.api.version>4.0.5</haunted.jaxb.api.version>
-        <haunted.jaxb.runtime.version>4.0.9</haunted.jaxb.runtime.version>
+        <haunted.jaxb.runtime.version>4.0.10</haunted.jaxb.runtime.version>
         <haunted.jboss.logging.version>3.6.3.Final</haunted.jboss.logging.version>
         <haunted.hibernate.version>7.4.14.Final</haunted.hibernate.version>
         <haunted.testcontainers.version>2.0.5</haunted.testcontainers.version>
